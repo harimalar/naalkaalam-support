@@ -34,10 +34,17 @@
   <a class="skip" href="#content">Skip to content</a>
   <div class="page">
     <nav aria-label="Legal and support">
+      {% if page.url contains '/android/' %}
+      <a href="{{ '/android/' | relative_url }}">Android support</a>
+      <a href="{{ '/android/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/android/terms/' | relative_url }}">Terms</a>
+      <a href="{{ '/android/disclaimer/' | relative_url }}">Disclaimer</a>
+      {% else %}
       <a href="{{ '/' | relative_url }}">Support</a>
       <a href="{{ '/privacy-policy/' | relative_url }}">Privacy</a>
       <a href="{{ '/terms-and-conditions/' | relative_url }}">Terms</a>
       <a href="{{ '/disclaimer/' | relative_url }}">Disclaimer</a>
+      {% endif %}
     </nav>
     <main id="content">{{ content }}</main>
     <footer>Naal Kaalam · நாள்காலம் · Malar Hari · <a href="mailto:rajhari@gmail.com">Contact</a></footer>

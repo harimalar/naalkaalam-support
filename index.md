@@ -23,3 +23,7 @@ The calendar is a cultural and informational reference. Verify important dates, 
 - [Astronomical, Astrological and Informational Disclaimer](DISCLAIMER.md)
 
 **Document date:** November 15, 2026.
+
+## Android testing version
+
+[Android support and privacy information](android/index.md).
