@@ -4,17 +4,18 @@ title: Android Privacy Policy
 permalink: /android/privacy/
 ---
 
+
 # Naal Kaalam (நாள்காலம்) — Privacy Policy
 
-**Last updated:** December 13, 2026<br>
-**Effective date:** December 13, 2026<br>
+**Last updated:** December 15, 2026<br>
+**Effective date:** December 15, 2026<br>
 **Developer:** Hari Rajagopalan (creator name: Malar Hari / மலர் ஹரி)<br>
 **Privacy contact:** [rajhari@gmail.com](mailto:rajhari@gmail.com)
 
 
 ## 1. Summary and scope
 
-Naal Kaalam, also styled **NaalKaalam**, is a Tamil daily calendar, Panchangam, Raasi Palan, festival and auspicious-date reference app for Android, with companion widgets. It is **100% free, ad-free and offline-first**. The current app has no subscriptions, in-app purchases, account registration or sign-in.
+Naal Kaalam, also styled **NaalKaalam**, is a Tamil daily calendar, Panchangam, Raasi Palan, festival, auspicious-date and devotional music app for Android, with companion widgets. It is **100% free, ad-free and offline-first**. The current app has no subscriptions, in-app purchases, account registration or sign-in.
 
 The calendar, bundled city calculations, horoscope guidance, saved dates, widgets and local reminders work without an internet connection. The app does not send personal information, advertising identifiers, usage history or tracking data to the developer or an analytics provider. We do not sell or rent app-user data, share it for advertising, or build advertising profiles.
 
@@ -43,6 +44,8 @@ The app does store information needed for features you use. This is local proces
 | Morning and fasting-day reminder preferences | Schedule notifications locally with Android. |
 | Bookmarked calendar dates, event titles, event categories, reference city/time zone and saved-date alert preferences | Maintain your saved-date list and optional reminders. |
 | Notification identifiers and scheduling status | Manage pending alerts and show their coverage. |
+| Music favorites, folder names, imported audio copies and their title/artist metadata | Organize and play your private music collection on this device. |
+| Current playlist, playback position and sleep timer | Continue user-started playback in the background and show system media controls. |
 | A calendar-card image and temporary export file when you choose Share | Prepare the content for the Android share sheet. |
 
 Settings needed by the app and its widget are shared within the app’s private on-device storage. This is sharing between components of Naal Kaalam, not disclosure to another company. Saved dates may reveal your interests or plans to someone who can access your device, notifications or backups; the developer cannot read them remotely.
@@ -58,6 +61,8 @@ City selection is manual, or a reference city is chosen locally from the device'
 Widgets can display calendar information on your Home Screen. Consider who can view those screens. You can remove widgets and turn off reminders without losing access to the calendar.
 
 **Saving an image is optional.** The selected destination app handles saving or sharing the image. Naal Kaalam does not request photo-library access. The app does not read or scan your existing photo library.
+
+**Music and selected files.** Playback uses a media foreground service only for user-started audio. Android displays playback controls and song/artist information in its notification area and on the Lock Screen. Music may continue while using another app or while the screen is off; use Pause or the sleep timer to stop it. No microphone, contacts or broad storage permission is requested. You choose individual audio files through Android’s system file picker; selected files are copied into private app storage and are not uploaded. A chosen cloud file provider may download your selected file under its own policies. Deleting an imported song removes the app’s copy only; deleting a folder keeps its songs. Uninstalling the app removes these private copies, favorites and folders. Keep your original files separately. Bundled recordings are installed with the app and play offline. Source and license credits are available from each bundled track’s menu.
 
 ## 6. Sharing and exported images
 
